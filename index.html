@@ -1,192 +1,550 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ajith Prasad | Product owner, developer and architect</title>
-<meta name="description" content="Ajith Prasad is a product owner, developer, and solution and infrastructure architect in Bangalore. He builds Wedzy, VoiceCatch, Karlo, Soundmark and more.">
-<link rel="canonical" href="https://ajithprasadpv.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://ajithprasadpv.github.io/">
-<meta property="og:title" content="Ajith Prasad | Product owner, developer and architect">
-<meta property="og:description" content="Mobile apps, desktop software, SaaS platforms and the infrastructure they run on.">
-<meta name="theme-color" content="#0d1110">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1110'/%3E%3Cpath d='M8 24 16 8l8 16M11.5 18h9' fill='none' stroke='%2366e094' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#0d1110;--raise:#151b19;--line:#29312e;--text:#e9eeeb;--soft:#a9b4af;--accent:#66e094;--mono:"JetBrains Mono",ui-monospace,monospace}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:.25em;text-decoration-thickness:1px}
-a:hover{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
-.nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:3.75rem;gap:1rem}
-.nav a{text-decoration:none}
-.nav .me{font-weight:600;white-space:nowrap}
-.nav div div{display:flex;gap:1.5rem;color:var(--soft);font-size:.95rem}
-h1,h2,h3{line-height:1.12;text-wrap:balance;letter-spacing:-.02em}
-.hero{padding:clamp(4rem,10vw,7.5rem) 0 clamp(3.5rem,8vw,6rem)}
-h1{font-size:clamp(2.5rem,7vw,4.75rem);font-weight:700;letter-spacing:-.035em;line-height:1.03;max-width:15ch}
-.roles{color:var(--accent);font:500 .95rem/1.7 var(--mono);margin-bottom:1.5rem}
-.hero .lead{font-size:1.25rem;line-height:1.55;color:var(--soft);max-width:56ch;margin:1.75rem 0 2.25rem}
-.btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.7rem 1.2rem;border:1px solid #4a5651;border-radius:8px;text-decoration:none;font-weight:600}
-.btn:hover{border-color:var(--accent)}
-.btn.main{background:var(--accent);border-color:var(--accent);color:#08120c}
-.btn.main:hover{background:#8bedb0;color:#08120c}
-section{padding:clamp(3.5rem,8vw,6rem) 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700}
-.intro{color:var(--soft);max-width:60ch;margin-top:.9rem}
-.feature{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
-.feature p{color:var(--soft);margin:1.1rem 0}
-.feature .btns{margin-top:1.75rem}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
-.shots img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
-.shots img:nth-child(2){transform:translateY(1.5rem)}
-.tech{font:400 .85rem/1.6 var(--mono);color:var(--soft)}
-.items{margin-top:2.5rem}
-.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:.75rem 3rem;padding:2rem 0;border-top:1px solid var(--line)}
-.item h3{font-size:1.4rem;font-weight:600}
-.item .kind{color:var(--soft);margin-top:.35rem;font-size:.98rem}
-.item .tech{margin-top:.75rem}
-.links{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin-top:.9rem;font-weight:600}
-.status{margin-top:.9rem;color:var(--soft);font-size:.95rem}
-.work{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 4rem;margin-top:2.75rem}
-.work h3{font-size:1.25rem;font-weight:600;margin-bottom:.6rem}
-.work p{color:var(--soft)}
-dl{margin-top:2.25rem}
-dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:.2rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
-dt{font-weight:600}dd{color:var(--soft)}
-.contact p{color:var(--soft);max-width:52ch;margin:1rem 0 1.75rem}
-footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--soft);font-size:.95rem}
-@media(max-width:760px){
-.feature,.item,.work,dl div{grid-template-columns:minmax(0,1fr)}
-.nav div div{gap:1rem}
-.shots{gap:.6rem;margin-bottom:1.5rem}.shots img{border-radius:10px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{:root{--bg:#fff;--text:#111;--soft:#444;--accent:#116b36;--line:#ccc}.nav,.shots{display:none}section{padding:1.5rem 0}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJITH_PRASAD // PRODUCT_OWNER :: DEVELOPER :: ARCHITECT</title>
+    <meta name="description" content="Ajith Prasad is a product owner, developer, and solution and infrastructure architect in Bangalore. He builds Wedzy, VoiceCatch, Karlo, Soundmark and more.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                        display: ['"Syncopate"', 'sans-serif'],
+                    },
+                    colors: {
+                        'cyber-black': '#050505',
+                        'cyber-gray': '#1a1a1a',
+                        'neon-green': '#00ff41',
+                        'neon-pink': '#ff00ff',
+                        'neon-cyan': '#00f3ff',
+                    },
+                    boxShadow: {
+                        'hard': '4px 4px 0px 0px currentColor',
+                        'hard-sm': '2px 2px 0px 0px currentColor',
+                        'hard-lg': '8px 8px 0px 0px currentColor',
+                    },
+                    animation: {
+                        'blink': 'blink 1s step-end infinite',
+                        'glitch': 'glitch 1s linear infinite',
+                    },
+                    keyframes: {
+                        blink: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050505;
+            background-image:
+                linear-gradient(rgba(0, 255, 65, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 65, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .cyber-card {
+            background: #0a0a0a;
+            border: 1px solid #333;
+            transition: all 0.2s ease;
+        }
+
+        .cyber-card:hover {
+            border-color: #00ff41;
+            box-shadow: 4px 4px 0px 0px #00ff41;
+            transform: translate(-2px, -2px);
+        }
+
+        .glitch-text:hover {
+            animation: glitch-anim 0.3s infinite;
+            color: #ff00ff;
+        }
+
+        @keyframes glitch-anim {
+            0% { transform: translate(0) }
+            20% { transform: translate(-2px, 2px) }
+            40% { transform: translate(-2px, -2px) }
+            60% { transform: translate(2px, 2px) }
+            80% { transform: translate(2px, -2px) }
+            100% { transform: translate(0) }
+        }
+
+        .project-card:hover .project-icon { color: inherit; }
+
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #050505; border-left: 1px solid #333; }
+        ::-webkit-scrollbar-thumb { background: #333; border: 1px solid #00ff41; }
+        ::-webkit-scrollbar-thumb:hover { background: #00ff41; }
+
+        @media print {
+            body { background: white !important; color: black !important; background-image: none !important; }
+            .no-print { display: none !important; }
+            .cyber-card { border: 1px solid #ccc !important; box-shadow: none !important; background: white !important; color: black !important; }
+            * { text-shadow: none !important; }
+            .text-neon-green, .text-neon-cyan, .text-neon-pink { color: #000 !important; }
+            a { text-decoration: underline; color: black !important; }
+        }
+    </style>
 </head>
-<body>
-<nav class="nav" aria-label="Main">
-  <div class="wrap"><a class="me" href="#top">Ajith Prasad</a>
-    <div><a href="#products">Products</a><a href="#systems">Systems</a><a href="#contact">Contact</a></div>
-  </div>
-</nav>
-<main id="top">
-  <header class="hero wrap">
-    <p class="roles">Product owner, developer, solution architect, infrastructure architect</p>
-    <h1>I take products from idea to production.</h1>
-    <p class="lead">I’m Ajith Prasad, based in Bangalore. I decide what to build, design how it fits together, and ship it: phone apps, desktop software, SaaS platforms and the infrastructure underneath.</p>
-    <div class="btns"><a class="btn main" href="#products">See what I’ve built</a><a class="btn" href="mailto:ajithprasadpv@gmail.com">Email me</a></div>
-  </header>
+<body class="text-gray-300 font-mono min-h-screen relative overflow-x-hidden selection:bg-neon-green selection:text-black">
 
-  <section id="products">
-    <div class="wrap feature">
-      <div>
-        <h2>Wedzy, now on iPhone</h2>
-        <p>A wedding planner for guests, budget, vendors and events. Say “paid the caterer 50,000” and the voice assistant drafts the update for you to approve.</p>
-        <p>It began on Android. The iPhone app is fully native, and one account works on both. Voice requests run through a Cloudflare Worker that checks each user and calls Claude, so no API key ever ships in the apps.</p>
-        <p class="tech">SwiftUI, SwiftData, Kotlin, Jetpack Compose, Firebase, Cloudflare Workers, Claude API</p>
-        <div class="btns"><a class="btn main" href="https://apps.apple.com/app/id6829027656">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.ajith.wedzy">Google Play</a><a class="btn" href="https://wedzy.online">wedzy.online</a></div>
-      </div>
-      <div class="shots">
-        <img src="assets/wedzy-budget.jpg" width="598" height="1300" alt="Wedzy budget screen on iPhone">
-        <img src="assets/wedzy-home.jpg" width="598" height="1300" alt="Wedzy home screen with a wedding countdown">
-        <img src="assets/wedzy-guests.jpg" width="598" height="1300" alt="Wedzy guest list screen on iPhone">
-      </div>
-    </div>
-  </section>
+    <!-- Top Status Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-cyber-black/90 backdrop-blur-sm border-b border-white/10 no-print">
+        <div class="max-w-7xl mx-auto px-4 h-12 flex items-center justify-between text-xs tracking-widest">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-2 text-neon-green text-[10px] sm:text-xs tracking-normal sm:tracking-widest">
+                    <span class="w-2 h-2 bg-neon-green rounded-full animate-blink"></span>
+                    SYSTEM_ONLINE
+                </span>
+                <span class="text-gray-600 hidden sm:inline">PRODUCT_OWNER :: ARCHITECT :: BANGALORE</span>
+            </div>
+            <div class="flex sm:gap-4 text-[10px] sm:text-xs tracking-normal sm:tracking-widest whitespace-nowrap">
+                <a href="https://github.com/ajithprasadpv" target="_blank" class="hover:text-neon-green transition-colors px-0.5 sm:px-2 py-1 hover:bg-neon-green/10 border border-transparent hover:border-neon-green">[ GITHUB ]</a>
+                <a href="https://x.com/ajithprasad" target="_blank" class="hover:text-neon-cyan transition-colors px-0.5 sm:px-2 py-1 hover:bg-neon-cyan/10 border border-transparent hover:border-neon-cyan">[ X.COM ]</a>
+                <a href="mailto:ajithprasadpv@gmail.com" class="hover:text-neon-pink transition-colors px-0.5 sm:px-2 py-1 hover:bg-neon-pink/10 border border-transparent hover:border-neon-pink">[ CONTACT ]</a>
+            </div>
+        </div>
+    </nav>
 
-  <section>
-    <div class="wrap">
-      <h2>More products</h2>
-      <div class="items">
-      <article class="item">
-        <div><h3>VoiceCatch</h3><p class="kind">Desktop app for Mac, Windows and Linux</p></div>
-        <div><p>Private voice to text. Hold a hotkey, speak, and the words land in whatever app you are using. Transcription runs on your own computer, so audio never leaves it.</p><p class="tech">Electron, TypeScript, Swift and C native helpers, local speech models, SQLite</p><p class="links"><a href="https://voicecatch.app">voicecatch.app</a><a href="https://github.com/ajithprasadpv/voicecatch-releases/releases">Downloads</a></p></div>
-      </article>
-      <article class="item">
-        <div><h3>Karlo</h3><p class="kind">Web app</p></div>
-        <div><p>A party DJ in the browser. Pick a vibe and it plays the best part of each song, then moves into the next, from a starter library of more than 8,000 songs.</p><p class="tech">Next.js, TypeScript, Cloudflare Workers, D1</p><p class="links"><a href="https://karlo.party">karlo.party</a></p></div>
-      </article>
-      <article class="item">
-        <div><h3>Soundmark</h3><p class="kind">SaaS platform with an Android TV player</p></div>
-        <div><p>Ambient music for restaurants, hotels, shops and other venues. Owners schedule music by time of day and manage every location from one dashboard.</p><p class="tech">Next.js, React, PostgreSQL, AWS S3, Android TV</p><p class="links"><a href="https://www.soundmark.com.co">soundmark.com.co</a></p></div>
-      </article>
-      <article class="item">
-        <div><h3>Telepromptly</h3><p class="kind">Android app</p></div>
-        <div><p>A floating teleprompter that sits over any camera app, with adjustable speed, mirror mode and saved scripts.</p><p class="tech">Kotlin, Jetpack Compose, WindowManager, Room</p><p class="links"><a href="https://play.google.com/store/apps/details?id=com.cipherkloud.telepromptly">Google Play</a><a href="https://github.com/ajithprasadpv/telepromptly-showcase">Details</a></p></div>
-      </article>
-      <article class="item">
-        <div><h3>Pathika PDF</h3><p class="kind">Android app</p></div>
-        <div><p>A fast, ad-free PDF reader that works offline, with night mode, bookmarks and page thumbnails.</p><p class="tech">Kotlin, Jetpack Compose, PdfRenderer, Room</p><p class="links"><a href="https://play.google.com/store/apps/details?id=io.pathika.pdfviewer">Google Play</a></p></div>
-      </article>
-      </div>
-    </div>
-  </section>
+    <main class="max-w-6xl mx-auto px-4 pt-24 pb-20">
 
-  <section id="systems">
-    <div class="wrap">
-      <h2>Platforms and infrastructure</h2>
-      <p class="intro">Larger systems where the architecture is the hard part: separating tenants, reaching into private networks and keeping sensitive data where it belongs.</p>
-      <div class="items">
-      <article class="item">
-        <div><h3>ScreenFleet</h3><p class="kind">Fleet management for commercial displays</p></div>
-        <div><p>A multi-tenant control plane for LG and Samsung screens. A gateway agent inside the customer’s network handles discovery, control and telemetry, while each tenant’s data stays in its own database schema.</p><p class="tech">FastAPI, PostgreSQL, Celery, Next.js, Docker, Kubernetes with Helm</p><p class="status">Private codebase</p></div>
-      </article>
-      <article class="item">
-        <div><h3>Oqulix Security</h3><p class="kind">Visibility into company data sent to AI tools</p></div>
-        <div><p>Endpoint agents and a self-hosted LLM gateway feed one dashboard for security teams. Content is classified on the device or in the gateway, so only metadata reaches the backend, and row-level security separates tenants.</p><p class="tech">Go, Swift, FastAPI, Redis Streams, PostgreSQL, React, LiteLLM</p><p class="status">Private codebase</p></div>
-      </article>
-      <article class="item">
-        <div><h3>FortiGate MCP Server</h3><p class="kind">Connects Claude to a Fortinet firewall</p></div>
-        <div><p>Lets an AI assistant answer questions from live firewall data. It is read-only by design, and an adapter layer leaves room for other vendors.</p><p class="tech">Python, Model Context Protocol, FortiOS REST API, Docker</p><p class="status">Private codebase</p></div>
-      </article>
-      </div>
-    </div>
-  </section>
+        <!-- Hero -->
+        <header class="mb-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+            <div class="lg:col-span-8">
+                <div class="inline-block px-2 py-1 mb-4 text-xs font-bold tracking-widest text-black bg-neon-green border border-neon-green">
+                    OPEN_FOR_WORK :: TRUE
+                </div>
+                <h1 class="text-[9.5vw] sm:text-5xl md:text-7xl font-display font-bold text-white mb-4 uppercase leading-none tracking-tighter glitch-text cursor-default">
+                    AJITH_PRASAD
+                </h1>
+                <h2 class="text-xl md:text-2xl text-neon-cyan font-bold tracking-tight">
+                    <span class="text-gray-500 mr-2">></span>PRODUCT_OWNER <span class="text-gray-500">+</span> DEVELOPER
+                </h2>
+                <h2 class="text-xl md:text-2xl text-gray-500 font-mono mt-1">
+                    <span class="text-gray-600 mr-2">#</span>SOLUTION_ARCHITECT <span class="text-gray-600">+</span> INFRA_ARCHITECT
+                </h2>
+            </div>
 
-  <section>
-    <div class="wrap">
-      <h2>How I work</h2>
-      <div class="work">
-        <div><h3>Product owner</h3><p>I set the scope, pricing and release plan, then stay with the product after launch. Wedzy went from an Android app to two platforms with paid plans and an AI assistant.</p></div>
-        <div><h3>Developer</h3><p>I like using the right native tools: Swift on iPhone, Kotlin on Android, TypeScript on the web, and Python or Go for services and agents.</p></div>
-        <div><h3>Solution architect</h3><p>I settle the contracts between parts early. Wedzy’s two apps share one API contract, and every Oqulix module builds against one event schema.</p></div>
-        <div><h3>Infrastructure architect</h3><p>I match hosting to the job: Cloudflare’s edge for light, global apps, and containers with Kubernetes for multi-tenant platforms.</p></div>
-      </div>
-    </div>
-  </section>
+            <!-- Connect -->
+            <div class="lg:col-span-4 cyber-card p-4 text-sm font-mono">
+                <div class="border-b border-white/10 pb-2 mb-3 text-gray-500 text-xs uppercase tracking-widest">Connect_Protocols</div>
+                <div class="flex flex-col gap-2">
+                    <a href="mailto:ajithprasadpv@gmail.com" class="flex justify-between items-center group hover:text-neon-pink transition-colors">
+                        <span>EMAIL</span>
+                        <span class="text-gray-500 group-hover:text-neon-pink text-xs">ajithprasadpv@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/ajithprasadpv" target="_blank" class="flex justify-between items-center group hover:text-neon-green transition-colors">
+                        <span>GITHUB</span>
+                        <span class="text-gray-500 group-hover:text-neon-green text-xs">ajithprasadpv</span>
+                    </a>
+                    <a href="https://x.com/ajithprasad" target="_blank" class="flex justify-between items-center group hover:text-neon-cyan transition-colors">
+                        <span>X.COM</span>
+                        <span class="text-gray-500 group-hover:text-neon-cyan text-xs">@ajithprasad</span>
+                    </a>
+                    <div class="flex justify-between items-center text-gray-600 mt-2 pt-2 border-t border-white/10">
+                        <span>LOC</span>
+                        <span>IN.Bangalore</span>
+                    </div>
+                </div>
+            </div>
+        </header>
 
-  <section>
-    <div class="wrap">
-      <h2>Toolkit</h2>
-      <dl>
-        <div><dt>Mobile</dt><dd>Swift, SwiftUI, SwiftData, StoreKit, Kotlin, Jetpack Compose, Room, Hilt</dd></div>
-        <div><dt>Web and desktop</dt><dd>TypeScript, React, Next.js, Electron</dd></div>
-        <div><dt>Backend and data</dt><dd>Python, FastAPI, Go, PostgreSQL, Redis, Celery, Firebase, SQLite</dd></div>
-        <div><dt>Cloud and infrastructure</dt><dd>Cloudflare Workers, Pages, D1 and Tunnel, AWS S3, Docker, Kubernetes, Helm, GitHub Actions</dd></div>
-        <div><dt>AI</dt><dd>Claude API, Model Context Protocol, LiteLLM, on-device speech recognition</dd></div>
-        <div><dt>Education</dt><dd>B.Tech in Computer Science, 2011</dd></div>
-      </dl>
-    </div>
-  </section>
+        <!-- Main Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <h2>Let’s build something</h2>
-      <p>I’m open to work. If you have a product to shape, a system to design or infrastructure to sort out, send me an email.</p>
-      <div class="btns"><a class="btn main" href="mailto:ajithprasadpv@gmail.com">ajithprasadpv@gmail.com</a><a class="btn" href="https://github.com/ajithprasadpv">GitHub</a><a class="btn" href="https://x.com/ajithprasad">X</a></div>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap">Ajith Prasad, Bangalore, India</div></footer>
+            <!-- LEFT COLUMN -->
+            <div class="lg:col-span-8 flex flex-col gap-16">
+
+                <!-- About -->
+                <section>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fas fa-terminal text-neon-green text-sm"></i>
+                        <h3 class="font-bold text-white text-xl uppercase tracking-wider">./cat about_me.txt</h3>
+                    </div>
+                    <div class="border-l-2 border-neon-green/30 pl-6 py-2 text-lg leading-relaxed text-gray-300">
+                        <p class="mb-4">
+                            <span class="text-neon-green font-bold">root@ajith:~$</span> I take products from idea to production: phone apps, desktop software, SaaS platforms and the infrastructure underneath.
+                        </p>
+                        <p>
+                            I decide what to build, design how it fits together, and ship it. That means Swift on iPhone, Kotlin on Android, TypeScript on the web, Python and Go for services, and Cloudflare or Kubernetes to run it all.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Experience -->
+                <section>
+                    <div class="flex items-center gap-2 mb-8">
+                        <i class="fas fa-history text-neon-cyan text-sm"></i>
+                        <h3 class="font-bold text-white text-xl uppercase tracking-wider">./view_logs --experience</h3>
+                    </div>
+
+                    <div class="cyber-card p-6 relative group">
+                        <div class="absolute top-0 right-0 p-2 opacity-50 text-[10px] text-gray-500 uppercase tracking-widest border-b border-l border-white/10 bg-black/50 no-print">
+                            log_id: 2024_present
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-baseline justify-between mb-4 border-b border-white/10 pb-4">
+                            <div>
+                                <h4 class="text-2xl font-bold text-white group-hover:text-neon-green transition-colors">Product Owner &amp; Architect</h4>
+                                <h5 class="text-gray-400">Founder &amp; Solo Engineer</h5>
+                            </div>
+                            <div class="font-mono text-neon-green bg-neon-green/10 px-2 py-1 text-xs mt-2 md:mt-0">
+                                [ 2024 – PRESENT ]
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-sm text-gray-400 font-mono">
+                            <li class="flex gap-3">
+                                <span class="text-neon-green">></span>
+                                <span><span class="text-white">Product owner:</span> set scope, pricing and release plans. Took Wedzy from an Android app to two platforms with paid plans and an AI assistant.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-neon-green">></span>
+                                <span><span class="text-white">Developer:</span> shipped a native iPhone app, three Android apps, a desktop app for Mac, Windows and Linux, and two web products.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-neon-green">></span>
+                                <span><span class="text-white">Solution architect:</span> settle the contracts between parts early. Wedzy’s two apps share one API contract, and every Oqulix module builds against one event schema.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-neon-green">></span>
+                                <span><span class="text-white">Infrastructure architect:</span> match hosting to the job, with Cloudflare’s edge for light, global apps and Kubernetes for multi-tenant platforms.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section>
+                    <div class="flex items-center gap-2 mb-8">
+                        <i class="fas fa-microchip text-neon-pink text-sm"></i>
+                        <h3 class="font-bold text-white text-xl uppercase tracking-wider">./run_projects.exe</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <!-- Wedzy -->
+                        <div class="cyber-card p-5 group project-card md:col-span-2">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-pink/10 text-neon-pink rounded-sm text-lg">💍</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <a href="https://apps.apple.com/app/id6829027656" target="_blank" class="text-xs hover:text-neon-pink text-gray-500 transition-colors border border-gray-700 hover:border-neon-pink px-2 py-1">[ APP STORE ]</a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.ajith.wedzy" target="_blank" class="text-xs hover:text-neon-pink text-gray-500 transition-colors border border-gray-700 hover:border-neon-pink px-2 py-1">[ PLAY STORE ]</a>
+                                    <a href="https://wedzy.online" target="_blank" class="text-xs hover:text-neon-pink text-gray-500 transition-colors border border-gray-700 hover:border-neon-pink px-2 py-1">[ WEBSITE ]</a>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-pink transition-colors">Wedzy</h4>
+                            <p class="text-xs text-neon-pink/60 mb-2 uppercase tracking-wider">Wedding Planner :: Now on iPhone</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Plan guests, budget, vendors and events. Say “paid the caterer 50,000” and the AI voice assistant drafts the update for you to approve. Native on both iPhone and Android, and one account works on both.</p>
+                            <div class="grid grid-cols-3 gap-3 mb-5 max-w-md"><img src="assets/wedzy-budget.jpg" width="598" height="1300" alt="Wedzy budget screen on iPhone" class="w-full h-auto border border-neon-pink/30"><img src="assets/wedzy-home.jpg" width="598" height="1300" alt="Wedzy home screen on iPhone" class="w-full h-auto border border-neon-pink/30"><img src="assets/wedzy-guests.jpg" width="598" height="1300" alt="Wedzy guests screen on iPhone" class="w-full h-auto border border-neon-pink/30"></div>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">SwiftUI</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Kotlin</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Compose</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Firebase</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Cloudflare Workers</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Claude API</span>
+                            </div>
+                        </div>
+
+                        <!-- VoiceCatch -->
+                        <div class="cyber-card p-5 group project-card ">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-cyan/10 text-neon-cyan rounded-sm text-lg">🎙️</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <a href="https://voicecatch.app" target="_blank" class="text-xs hover:text-neon-cyan text-gray-500 transition-colors border border-gray-700 hover:border-neon-cyan px-2 py-1">[ WEBSITE ]</a>
+                                    <a href="https://github.com/ajithprasadpv/voicecatch-releases/releases" target="_blank" class="text-xs hover:text-neon-cyan text-gray-500 transition-colors border border-gray-700 hover:border-neon-cyan px-2 py-1">[ DOWNLOAD ]</a>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-cyan transition-colors">VoiceCatch</h4>
+                            <p class="text-xs text-neon-cyan/60 mb-2 uppercase tracking-wider">Private Voice to Text :: Desktop</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Hold a hotkey, speak, and the words land in whatever app you are using. Runs on Mac, Windows and Linux, and transcribes on your own computer.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Electron</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">TypeScript</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Swift</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">SQLite</span>
+                            </div>
+                        </div>
+
+                        <!-- Karlo -->
+                        <div class="cyber-card p-5 group project-card ">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-green/10 text-neon-green rounded-sm text-lg">🎧</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <a href="https://karlo.party" target="_blank" class="text-xs hover:text-neon-green text-gray-500 transition-colors border border-gray-700 hover:border-neon-green px-2 py-1">[ WEBSITE ]</a>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-green transition-colors">Karlo</h4>
+                            <p class="text-xs text-neon-green/60 mb-2 uppercase tracking-wider">Party DJ :: Web</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Pick a vibe and it plays the best part of each song, then moves into the next. Starter library of more than 8,000 songs.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Next.js</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">TypeScript</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Workers</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">D1</span>
+                            </div>
+                        </div>
+
+                        <!-- Soundmark -->
+                        <div class="cyber-card p-5 group project-card ">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-pink/10 text-neon-pink rounded-sm text-lg">🎵</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <a href="https://www.soundmark.com.co" target="_blank" class="text-xs hover:text-neon-pink text-gray-500 transition-colors border border-gray-700 hover:border-neon-pink px-2 py-1">[ WEBSITE ]</a>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-pink transition-colors">Soundmark</h4>
+                            <p class="text-xs text-neon-pink/60 mb-2 uppercase tracking-wider">Ambient Music :: SaaS</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Ambient music for restaurants, hotels, shops and other venues. Schedule by time of day and manage every location from one dashboard.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Next.js</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">PostgreSQL</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">AWS S3</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Android TV</span>
+                            </div>
+                        </div>
+
+                        <!-- Telepromptly -->
+                        <div class="cyber-card p-5 group project-card ">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-green/10 text-neon-green rounded-sm text-lg">🎬</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <a href="https://play.google.com/store/apps/details?id=com.cipherkloud.telepromptly" target="_blank" class="text-xs hover:text-neon-green text-gray-500 transition-colors border border-gray-700 hover:border-neon-green px-2 py-1">[ PLAY STORE ]</a>
+                                    <a href="https://github.com/ajithprasadpv/telepromptly-showcase" target="_blank" class="text-xs hover:text-neon-green text-gray-500 transition-colors border border-gray-700 hover:border-neon-green px-2 py-1">[ REPO ]</a>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-green transition-colors">Telepromptly</h4>
+                            <p class="text-xs text-neon-green/60 mb-2 uppercase tracking-wider">Floating Teleprompter :: Android</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">A floating teleprompter that works over any camera app, with adjustable speed, mirror mode, custom fonts and saved scripts.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Kotlin</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Compose</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">WindowManager</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Hilt</span>
+                            </div>
+                        </div>
+
+                        <!-- Pathika PDF -->
+                        <div class="cyber-card p-5 group project-card md:col-span-2">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-cyan/10 text-neon-cyan rounded-sm text-lg">📄</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <a href="https://play.google.com/store/apps/details?id=io.pathika.pdfviewer" target="_blank" class="text-xs hover:text-neon-cyan text-gray-500 transition-colors border border-gray-700 hover:border-neon-cyan px-2 py-1">[ PLAY STORE ]</a>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-cyan transition-colors">Pathika PDF</h4>
+                            <p class="text-xs text-neon-cyan/60 mb-2 uppercase tracking-wider">Clean PDF Viewer :: Android</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Minimalist, ad-free PDF viewer that works offline, with night mode, pinch-to-zoom, page thumbnails and bookmarks.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Kotlin</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Compose</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Room</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">DataStore</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Platforms and infrastructure -->
+                <section>
+                    <div class="flex items-center gap-2 mb-8">
+                        <i class="fas fa-network-wired text-neon-cyan text-sm"></i>
+                        <h3 class="font-bold text-white text-xl uppercase tracking-wider">./deploy --infrastructure</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <!-- ScreenFleet -->
+                        <div class="cyber-card p-5 group project-card md:col-span-2">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-cyan/10 text-neon-cyan rounded-sm text-lg">🖥️</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <span class="text-xs text-gray-500 border border-gray-700 px-2 py-1">[ PRIVATE ]</span>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-cyan transition-colors">ScreenFleet</h4>
+                            <p class="text-xs text-neon-cyan/60 mb-2 uppercase tracking-wider">Display Fleet Management :: SaaS</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">A multi-tenant control plane for LG and Samsung commercial screens. A gateway agent inside the customer’s network handles discovery, control and telemetry, and each tenant’s data stays in its own database schema.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">FastAPI</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">PostgreSQL</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Celery</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Next.js</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Docker</span>
+                                <span class="text-neon-cyan border border-neon-cyan/30 px-2 py-1">Kubernetes</span>
+                            </div>
+                        </div>
+
+                        <!-- Oqulix Security -->
+                        <div class="cyber-card p-5 group project-card ">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-green/10 text-neon-green rounded-sm text-lg">🛡️</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <span class="text-xs text-gray-500 border border-gray-700 px-2 py-1">[ PRIVATE ]</span>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-green transition-colors">Oqulix Security</h4>
+                            <p class="text-xs text-neon-green/60 mb-2 uppercase tracking-wider">AI Data Visibility</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Shows security teams where company data goes when people use AI tools. Content is classified on the device or in the gateway, so only metadata reaches the backend.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Go</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Swift</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">FastAPI</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">Redis Streams</span>
+                                <span class="text-neon-green border border-neon-green/30 px-2 py-1">LiteLLM</span>
+                            </div>
+                        </div>
+
+                        <!-- FortiGate MCP Server -->
+                        <div class="cyber-card p-5 group project-card ">
+                            <div class="flex justify-between items-start gap-3 mb-4">
+                                <div class="p-2 bg-neon-pink/10 text-neon-pink rounded-sm text-lg">🔥</div>
+                                <div class="flex flex-wrap justify-end gap-2">
+                                    <span class="text-xs text-gray-500 border border-gray-700 px-2 py-1">[ PRIVATE ]</span>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-1 group-hover:text-neon-pink transition-colors">FortiGate MCP Server</h4>
+                            <p class="text-xs text-neon-pink/60 mb-2 uppercase tracking-wider">Firewall Data for Claude</p>
+                            <p class="text-xs text-gray-400 mb-4 leading-relaxed">Lets an AI assistant answer questions from live Fortinet firewall data. Read-only by design, with an adapter layer ready for other vendors.</p>
+                            <div class="flex flex-wrap gap-2 text-[10px] uppercase font-bold tracking-wider">
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Python</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">MCP</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">FortiOS API</span>
+                                <span class="text-neon-pink border border-neon-pink/30 px-2 py-1">Docker</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="lg:col-span-4 space-y-8">
+
+                <!-- Skills -->
+                <div class="cyber-card p-6 border-t-4 border-t-neon-green">
+                    <h3 class="text-sm font-bold text-gray-500 uppercase tracking-widest mb-6">
+                        <i class="fas fa-code mr-2"></i>Loaded_Modules
+                    </h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between text-xs mb-2 text-neon-green">
+                                <span>PRODUCT_OWNERSHIP</span><span>LOADED</span>
+                            </div>
+                            <div class="h-1 bg-gray-800 w-full">
+                                <div class="h-full bg-neon-green w-full shadow-[0_0_10px_rgba(0,255,65,0.5)]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-2 text-neon-cyan">
+                                <span>FULL_STACK_DEV</span><span>LOADED</span>
+                            </div>
+                            <div class="h-1 bg-gray-800 w-full">
+                                <div class="h-full bg-neon-cyan w-full shadow-[0_0_10px_rgba(0,243,255,0.5)]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-2 text-neon-pink">
+                                <span>SOLUTION_ARCHITECTURE</span><span>LOADED</span>
+                            </div>
+                            <div class="h-1 bg-gray-800 w-full">
+                                <div class="h-full bg-neon-pink w-full shadow-[0_0_10px_rgba(255,0,255,0.5)]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs mb-2 text-neon-green">
+                                <span>INFRA_ARCHITECTURE</span><span>LOADED</span>
+                            </div>
+                            <div class="h-1 bg-gray-800 w-full">
+                                <div class="h-full bg-neon-green w-full shadow-[0_0_10px_rgba(0,255,65,0.5)]"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-white/10 grid grid-cols-2 gap-2">
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">SWIFT / SWIFTUI</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">KOTLIN / COMPOSE</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">TYPESCRIPT</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">REACT / NEXT.JS</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">PYTHON / FASTAPI</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">GO</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">ELECTRON</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">FIREBASE</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">POSTGRESQL</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">REDIS</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">CLOUDFLARE</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">AWS S3</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">DOCKER</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">KUBERNETES</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">CLAUDE API</div>
+                        <div class="text-xs text-center p-2 bg-white/5 border border-white/10 hover:border-neon-green hover:text-neon-green transition-all cursor-crosshair">MCP</div>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="cyber-card p-6 border-t-4 border-t-neon-pink">
+                    <h3 class="text-sm font-bold text-gray-500 uppercase tracking-widest mb-6">
+                        <i class="fas fa-bolt mr-2"></i>Runtime_Stats
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-gray-400 text-sm">Products_Live</span>
+                            <span class="text-neon-green font-bold text-2xl font-display">6</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-gray-400 text-sm">Play_Store_Apps</span>
+                            <span class="text-neon-cyan font-bold text-2xl font-display">3</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-gray-400 text-sm">App_Store_Apps</span>
+                            <span class="text-neon-pink font-bold text-2xl font-display">1</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-400 text-sm">Status</span>
+                            <span class="text-neon-green text-xs font-bold border border-neon-green px-2 py-1 animate-pulse">BUILDING</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="cyber-card p-6 border-t-4 border-t-neon-cyan">
+                    <h3 class="text-sm font-bold text-gray-500 uppercase tracking-widest mb-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>Knowledge_Base
+                    </h3>
+                    <div class="mb-4">
+                        <div class="text-white font-bold">B.Tech — Computer Science</div>
+                        <div class="text-xs text-gray-500 mt-1">University · 2011</div>
+                    </div>
+                    <div class="pt-4 border-t border-white/10">
+                        <div class="text-white font-bold">Product, Apps &amp; Infrastructure</div>
+                        <div class="text-xs text-gray-500 mt-1">Self-taught · Live on the App Store and Google Play</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <footer class="mt-20 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-gray-600 font-mono">
+            <div>
+                AJITH_PRASAD_PV &nbsp;::&nbsp; <span class="text-gray-500">BANGALORE, INDIA</span>
+            </div>
+            <div class="mt-2 md:mt-0 flex gap-4">
+                <a href="mailto:ajithprasadpv@gmail.com" class="hover:text-neon-green transition-colors">ajithprasadpv@gmail.com</a>
+                <span class="text-gray-700">|</span>
+                <a href="https://x.com/ajithprasad" target="_blank" class="hover:text-neon-cyan transition-colors">@ajithprasad</a>
+            </div>
+        </footer>
+
+    </main>
+
 </body>
 </html>
